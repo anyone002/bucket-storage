@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bucket Storage Akademik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bucket Storage Akademik</h1>
+        <button id="tombolLogin">Login Admin</button>
+    </header>
+    <main>
+        <form id="formCari">
+            <input id="kataKunci" placeholder="Cari nama file...">
+            <button>Cari</button>
+        </form>
+        <nav id="jejak"></nav>
+        <div id="aksi" hidden>
+            <button id="tombolBaru"></button>
+            <div id="areaUpload" hidden>
+                <p>Seret file ke sini (PDF, DOCX, XLSX, JPG, maks. 2 MB)</p>
+                <label class="tombol">Unggah File
+                    <input type="file" id="inputFile" multiple hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg">
+                </label>
+            </div>
+        </div>
+        <ul id="daftar"></ul>
+    </main>
+    <dialog id="dialogLogin">
+        <form id="formLogin">
+            <strong>Login Admin</strong>
+            <input id="email" type="email" placeholder="Email" required>
+            <input id="password" type="password" placeholder="Password" required>
+            <button>Masuk</button>
+            <button type="button" class="sekunder" id="batal">Batal</button>
+        </form>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
